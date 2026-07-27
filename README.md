@@ -26,6 +26,7 @@ The resources are continuously updated to include cutting-edge research. We enco
 
 -----
 
+
 ## Search Engine Integration
 
 \<details open\>
@@ -247,6 +248,10 @@ This section categorizes DR Agents based on their operational workflows, from st
 
 This section provides an overview of performance metrics for various DR Agents on key academic benchmarks.
 
+### Complementary Web-Agent Benchmarks
+
+- **[ClawBench](https://github.com/reacher-z/ClawBench)** ([paper](https://arxiv.org/abs/2604.08523), [project](https://claw-bench.com/)) — An open benchmark for browser agents completing everyday tasks on 144 live websites, with isolated Docker runs, request-level outcome checks, and replayable action, screenshot, network, and message traces. It complements QA-focused deep-research benchmarks with end-to-end web interaction evaluation.
+
 \<details open\>
 \<summary\>📊 \<b\>QA Benchmark Performance (Hotpot / 2Wiki / NQ / TQ / GPQA)\</b\>\</summary\>
 
@@ -294,4 +299,3 @@ Atom-Searcher consistently outperforms both training-based and prompt-based meth
 We welcome contributions to expand and improve this resource. If you have suggestions for missing papers, corrections, or other valuable additions, please **open an issue** to discuss your proposal or **submit a pull request** with your changes.
 
 -----
-
